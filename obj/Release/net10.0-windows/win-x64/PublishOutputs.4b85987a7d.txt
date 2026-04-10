@@ -1,0 +1,4 @@
+C:\print-agent\appsettings.json
+C:\print-agent\appsettings.Production.json
+C:\print-agent\PrintAgent.pdb
+C:\print-agent\PrintAgent.exe
